@@ -118,4 +118,20 @@
 |  |
 | ------- |
 | [0942-di-string-match](https://github.com/GV-THEJASH/Leet-Code/tree/master/0942-di-string-match) |
+## Tree
+|  |
+| ------- |
+| [0100-same-tree](https://github.com/GV-THEJASH/Leet-Code/tree/master/0100-same-tree) |
+## Depth-First Search
+|  |
+| ------- |
+| [0100-same-tree](https://github.com/GV-THEJASH/Leet-Code/tree/master/0100-same-tree) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0100-same-tree](https://github.com/GV-THEJASH/Leet-Code/tree/master/0100-same-tree) |
+## Binary Tree
+|  |
+| ------- |
+| [0100-same-tree](https://github.com/GV-THEJASH/Leet-Code/tree/master/0100-same-tree) |
 <!---LeetCode Topics End-->
